@@ -76,6 +76,11 @@ const og = imagen ? new URL(imagen, Astro.site) : undefined;
       import { iniciarAnimaciones } from '../scripts/animaciones';
       document.addEventListener('astro:page-load', iniciarAnimaciones);
 
+      // Las imágenes no se pueden arrastrar (también en Firefox, que no hace caso al CSS)
+      document.addEventListener('dragstart', (e) => {
+        if ((e.target as Element)?.closest?.('img, picture, svg')) e.preventDefault();
+      });
+
       // Dirección de la transición: entrar en un proyecto desliza hacia un lado
       // y volver, hacia el otro. Durante el cambio, el salto a la sección
       // (p. ej. #proyectos) es directo, sin el desplazamiento suave desde arriba.
