@@ -11,7 +11,7 @@ orden: 5
 
 Comprobar si un abridor de botellas de metacrilato aguanta el uso sin romperse.
 
-## Cómo lo hice
+## Cómo se hizo
 
 - Modelo de la pieza y simulación por elementos finitos en Ansys.
 - Análisis de tensiones y deformaciones.

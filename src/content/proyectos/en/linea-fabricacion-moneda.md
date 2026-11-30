@@ -11,7 +11,7 @@ orden: 4
 
 Represent a complete industrial process: how a coin goes from raw material to finished part.
 
-## How I did it
+## How it was done
 
 - Definition of the line's workflow.
 - SolidWorks model of each component.

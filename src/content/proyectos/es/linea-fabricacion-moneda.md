@@ -11,7 +11,7 @@ orden: 4
 
 Representar un proceso industrial completo: cómo pasa una moneda de la materia prima a la pieza acabada.
 
-## Cómo lo hice
+## Cómo se hizo
 
 - Definición del flujo de trabajo de la línea.
 - Modelado de cada componente en SolidWorks.

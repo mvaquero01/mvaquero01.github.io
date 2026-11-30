@@ -15,9 +15,9 @@ orden: 1
 
 En las clínicas pequeñas, los pacientes llaman cuando ya está cerrado o cancelan a última hora, y ese hueco en la agenda es dinero perdido. Recepción pierde mucho tiempo confirmando y moviendo citas a mano.
 
-## Cómo lo hice
+## Cómo se hizo
 
-- Junto a mi socio, montamos Zitalia como agencia de automatización para clínicas.
+- Zitalia nace como agencia de automatización para clínicas, fundada por dos socios.
 - El bot funciona con **n8n**: recibe los mensajes de WhatsApp (API oficial de Meta), usa la **API de Claude** para entender qué quiere el paciente y responde en lenguaje natural.
 - Está conectado a **Google Calendar**: ofrece horas libres, las bloquea unos minutos mientras el paciente elige y comprueba la agenda antes de confirmar.
 - Lo que no sabe resolver, las urgencias o los mensajes ambiguos los pasa a recepción, y nunca da consejo médico.

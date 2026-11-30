@@ -11,7 +11,7 @@ orden: 5
 
 Check whether an acrylic bottle opener can withstand use without breaking.
 
-## How I did it
+## How it was done
 
 - Part model and finite-element simulation in Ansys.
 - Stress and strain analysis.

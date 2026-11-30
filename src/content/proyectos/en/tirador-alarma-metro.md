@@ -1,6 +1,6 @@
 ---
 titulo: "3D replica of a metro handle"
-resumen: "I measured a real part with a calliper and turned it into a 3D model, detailed drawings and a 3D-printed replica."
+resumen: "Measurement of a real part with a calliper and its conversion into a 3D model, detailed drawings and a 3D-printed replica."
 fecha: "2024"
 portada: /img/proyectos/tirador-alarma-metro/portada.jpg
 tecnologias: [SolidWorks, Metrology, 3D printing]
@@ -11,7 +11,7 @@ orden: 3
 
 Start from a physical part, the emergency handle of a metro carriage, with no drawings, and reproduce it accurately.
 
-## How I did it
+## How it was done
 
 - Measurements with a calliper.
 - 3D model in SolidWorks.

@@ -1,6 +1,6 @@
 ---
 titulo: "Web de reservas para una barbería"
-resumen: "Web y panel de gestión para la barbería de un amigo: los clientes reservan cita online y él lleva agenda, clientes, caja y estadísticas desde el móvil. Funcionando con clientes reales."
+resumen: "Web y panel de gestión para una barbería: los clientes reservan cita online y el barbero lleva agenda, clientes, caja y estadísticas desde el móvil. En funcionamiento con clientes reales."
 fecha: "2026"
 portada: /img/proyectos/reservas-barberia/portada.jpg
 tecnologias: [React, Vite, Firebase, Vercel, n8n]
@@ -12,9 +12,9 @@ orden: 2
 
 ## El problema
 
-Un amigo abrió su barbería y gestionaba las citas por teléfono y WhatsApp. Necesitaba que los clientes pudieran reservar solos y tener su agenda ordenada sin pagar una aplicación de suscripción.
+La barbería gestionaba las citas por teléfono y WhatsApp. Necesitaba que los clientes pudieran reservar solos y tener su agenda ordenada sin pagar una aplicación de suscripción.
 
-## Cómo lo hice
+## Cómo se hizo
 
 - Web en **React** con **Vite**, publicada en **Vercel**, pensada sobre todo para el móvil.
 - Reserva en tres pasos: servicio, día y hora, y confirmación. Solo ofrece las horas que de verdad están libres según el horario y los bloqueos.
