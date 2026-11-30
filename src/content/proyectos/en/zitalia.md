@@ -17,7 +17,7 @@ In small clinics, patients call after closing time or cancel at the last minute,
 
 ## How it was done
 
-- Zitalia was founded by two partners as an automation agency for clinics.
+- Founded together with my partner as an automation agency for clinics.
 - The bot runs on **n8n**: it receives WhatsApp messages (Meta's official API), uses the **Claude API** to understand what the patient wants and replies in natural language.
 - It is connected to **Google Calendar**: it offers free slots, holds them for a few minutes while the patient chooses and checks the calendar again before confirming.
 - Anything it cannot handle, urgent cases or unclear messages go to reception, and it never gives medical advice.

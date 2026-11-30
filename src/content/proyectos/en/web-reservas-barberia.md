@@ -1,6 +1,6 @@
 ---
 titulo: "Booking website for a barbershop"
-resumen: "Website and management panel for a barbershop: customers book online and the barber runs the calendar, customers, takings and stats from his phone. Live with real customers."
+resumen: "Website and management panel for a friend's barbershop, in real daily use: customers book online and he runs the calendar, customers, takings and stats from his phone."
 fecha: "2026"
 portada: /img/proyectos/reservas-barberia/portada.jpg
 tecnologias: [React, Vite, Firebase, Vercel, n8n]
@@ -12,7 +12,7 @@ orden: 2
 
 ## The problem
 
-The barbershop handled bookings by phone and WhatsApp. It needed customers to book by themselves and a tidy calendar, without paying for a subscription app.
+A friend opened his barbershop and handled bookings by phone and WhatsApp. He needed customers to book by themselves and a tidy calendar, without paying for a subscription app.
 
 ## How it was done
 
@@ -25,4 +25,4 @@ The barbershop handled bookings by phone and WhatsApp. It needed customers to bo
 
 ## Result
 
-The website is live and the barbershop uses it every day to receive and manage its bookings.
+It is not a demo: the website is in production and is what the barbershop uses day to day. Customers book their real appointments through it, and the barber manages his calendar, customers and takings from the panel.
