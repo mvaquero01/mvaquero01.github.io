@@ -22,7 +22,7 @@ Los cambios se ven al momento al guardar cualquier archivo.
 | Proyectos | `src/content/proyectos/es/` y `src/content/proyectos/en/` |
 | Textos fijos (menú, botones) | `src/i18n/es.json` y `src/i18n/en.json` |
 | Colores y fuentes | arriba del todo en `src/styles/global.css` |
-| CV en PDF | `public/cv/CV_Mario_ES.pdf` y `public/cv/CV_Mario_EN.pdf` |
+| CV en PDF | `public/cv/CV_Mario_Vaquero_ES.pdf` y `public/cv/CV_Mario_Vaquero_EN.pdf` |
 
 En los `.json`, los campos con `"es"` y `"en"` llevan el texto en cada idioma.
 
