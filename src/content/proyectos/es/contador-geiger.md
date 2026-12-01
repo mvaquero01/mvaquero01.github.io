@@ -22,4 +22,4 @@ Construir un detector de radiación funcional y comprobar que mide bien.
 
 ## Resultado
 
-El contador funciona: detecta la radiación de fondo y distingue los objetos que emiten radiación.
+Contador construido y calibrado con éxito, que detecta la radiación de fondo y distingue los objetos que emiten radiación.

@@ -21,4 +21,4 @@ Representar un proceso industrial completo: cómo pasa una moneda de la materia 
 
 ## Resultado
 
-Línea completa modelada, desde la materia prima hasta la moneda acabada.
+Ensamblaje completo de la línea en SolidWorks, que muestra cada etapa del proceso y cómo interactúan las máquinas entre sí y con el material hasta convertirlo en moneda.

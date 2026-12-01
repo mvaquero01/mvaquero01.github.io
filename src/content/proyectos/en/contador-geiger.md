@@ -22,4 +22,4 @@ Build a working radiation detector and check that it measures correctly.
 
 ## Result
 
-The counter works: it detects background radiation and picks out objects that emit radiation.
+Counter successfully built and calibrated, which detects background radiation and picks out objects that emit radiation.

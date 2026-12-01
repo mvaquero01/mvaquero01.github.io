@@ -21,4 +21,4 @@ Represent a complete industrial process: how a coin goes from raw material to fi
 
 ## Result
 
-A complete line modelled, from raw material to finished coin.
+A complete assembly of the line in SolidWorks, showing each stage of the process and how the machines interact with each other and with the material until it becomes a coin.
