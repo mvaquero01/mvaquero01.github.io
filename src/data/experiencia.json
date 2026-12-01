@@ -14,13 +14,13 @@
     "logros": {
       "es": [
         "Programo rutinas de medición en máquinas de medición por coordenadas (CMM) y en sistemas de medición por comparación.",
-        "Monto y calibro equipos de medición para dejarlos listos y fiables.",
+        "Monto y calibro equipos de medición.",
         "Preparo informes con los resultados de las mediciones y los analizo para sacar conclusiones."
       ],
       "en": [
-        "I write measurement programs for coordinate measuring machines (CMM) and comparative gauging systems.",
-        "I set up and calibrate measuring equipment so it is ready and reliable.",
-        "I prepare reports with the measurement results and analyse them to draw conclusions."
+        "Write measurement programs for coordinate measuring machines (CMM) and comparative gauging systems.",
+        "Set up and calibrate measuring equipment.",
+        "Prepare measurement reports and analyse the results to draw conclusions."
       ]
     },
     "tecnologias": [
@@ -53,12 +53,12 @@
     "fin": null,
     "logros": {
       "es": [
-        "Entrenador de equipos de 12 y 16 años: planifico y dirijo las sesiones semanales.",
-        "Gestión del equipo y coordinación con las familias y el cuerpo técnico del club."
+        "Entreno equipos de fútbol base: planifico y dirijo las sesiones semanales.",
+        "Gestiono el grupo y me coordino con las familias y el cuerpo técnico del club."
       ],
       "en": [
-        "Coach of under-12 and under-16 teams: I plan and lead the weekly training sessions.",
-        "Team management and coordination with families and the club's coaching staff."
+        "Coach youth football teams, planning and leading the weekly training sessions.",
+        "Manage the group and coordinate with families and the club's coaching staff."
       ]
     },
     "tecnologias": [],
@@ -78,10 +78,10 @@
     "fin": null,
     "logros": {
       "es": [
-        "Clases de matemáticas, física, química y tecnología a alumnos de ESO y Bachillerato, adaptadas al nivel y al ritmo de cada uno."
+        "Doy clases de matemáticas, física, química y tecnología a alumnos de ESO y Bachillerato, adaptadas al nivel y al ritmo de cada uno."
       ],
       "en": [
-        "Maths, physics, chemistry and technology lessons for secondary and high-school students, adapted to each student's level and pace."
+        "Teach maths, physics, chemistry and technology to secondary and high-school students, adapting each lesson to the student's level and pace."
       ]
     },
     "tecnologias": [],
@@ -104,10 +104,12 @@
     "fin": "2025",
     "logros": {
       "es": [
-        "Cocina y servicio en un food truck de hamburguesas: preparación de los pedidos y atención a los clientes, con un ritmo rápido en un espacio reducido y coordinación constante con el equipo."
+        "Preparación de pedidos y atención al cliente a un ritmo rápido y en un espacio reducido.",
+        "Coordinación constante con el resto del equipo."
       ],
       "en": [
-        "Kitchen and service in a burger food truck: preparing orders and serving customers, at a fast pace in a small space with constant team coordination."
+        "Prepared orders and served customers at a fast pace in a small space.",
+        "Coordinated constantly with the rest of the team."
       ]
     },
     "tecnologias": [],
