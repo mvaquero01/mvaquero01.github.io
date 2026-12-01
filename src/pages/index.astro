@@ -10,8 +10,15 @@ const en = ruta('/en/');
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Portfolio</title>
+    <title>Mario Vaquero · Portafolio</title>
     <meta name="robots" content="noindex" />
+    <!-- Vista previa al compartir la dirección principal (WhatsApp y las redes no ejecutan el script) -->
+    <meta name="description" content="Portafolio de Mario Vaquero: Ingeniería Industrial (UPC) y Renishaw. Proyectos, experiencia y formación." />
+    <meta property="og:title" content="Mario Vaquero · Portafolio" />
+    <meta property="og:description" content="Ingeniería Industrial (UPC) y Renishaw. Proyectos, experiencia y formación." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content={new URL('/img/og/portada-es.jpg', Astro.site)} />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="alternate" hreflang="es" href={es} />
     <link rel="alternate" hreflang="en" href={en} />
     <script is:inline define:vars={{ es, en }}>

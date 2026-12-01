@@ -26,7 +26,8 @@ const tituloCompleto = titulo ? `${titulo} · ${nombre}` : `${nombre} · ${t(lan
 const desc = descripcion ?? t(lang, 'meta.descripcion');
 const canonica = new URL(Astro.url.pathname, Astro.site);
 const alt = new URL(alternativa, Astro.site);
-const og = imagen ? new URL(imagen, Astro.site) : undefined;
+// Imagen al compartir el enlace: la portada del proyecto o, si no hay, la tarjeta general del idioma
+const og = new URL(imagen ?? `/img/og/portada-${lang}.jpg`, Astro.site);
 ---
 
 <!doctype html>
@@ -43,7 +44,8 @@ const og = imagen ? new URL(imagen, Astro.site) : undefined;
     <meta property="og:title" content={tituloCompleto} />
     <meta property="og:description" content={desc} />
     <meta property="og:type" content="website" />
-    {og && <meta property="og:image" content={og} />}
+    <meta property="og:image" content={og} />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#12306a" />
 
     <!-- Antes de pintar: tema guardado (o el del sistema) y marca de que hay JS -->
