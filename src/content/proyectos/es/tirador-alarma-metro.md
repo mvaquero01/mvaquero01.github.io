@@ -2,16 +2,18 @@
 titulo: "Réplica 3D de un tirador de metro"
 resumen: "Medición de una pieza real con pie de rey y su conversión en modelo 3D, planos detallados y réplica impresa en 3D."
 fecha: "2024"
+duracion: "1 cuatrimestre"
+rol: "Proyecto en grupo"
 portada: /img/proyectos/tirador-alarma-metro/portada.jpg
 tecnologias: [SolidWorks, Metrología, Impresión 3D]
 orden: 3
 ---
 
-## El problema
+## Objetivo
 
 Partir de una pieza física, el tirador de alarma de un vagón de metro, sin planos, y reproducirla con exactitud.
 
-## Cómo se hizo
+## Proceso
 
 - Toma de medidas con pie de rey.
 - Modelo 3D en SolidWorks.

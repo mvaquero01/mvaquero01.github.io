@@ -10,11 +10,11 @@ enlaces:
 orden: 2
 ---
 
-## The problem
+## Goal
 
 A friend opened his barbershop and handled bookings by phone and WhatsApp. He needed customers to book by themselves and a tidy calendar, without paying for a subscription app.
 
-## How it was done
+## Process
 
 - **React** website with **Vite**, deployed on **Vercel**, designed mainly for mobile.
 - Three-step booking: service, date and time, and confirmation. It only offers slots that are really free, based on working hours and blocked times.

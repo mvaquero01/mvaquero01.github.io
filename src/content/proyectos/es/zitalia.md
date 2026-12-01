@@ -11,11 +11,11 @@ destacado: true
 orden: 1
 ---
 
-## El problema
+## Objetivo
 
-En las clínicas pequeñas, los pacientes llaman cuando ya está cerrado o cancelan a última hora, y ese hueco en la agenda es dinero perdido. Recepción pierde mucho tiempo confirmando y moviendo citas a mano.
+En las clínicas pequeñas, los pacientes llaman cuando ya está cerrado o cancelan a última hora, y ese hueco en la agenda es dinero perdido. Recepción pierde mucho tiempo confirmando y moviendo citas a mano. El objetivo es que el paciente gestione su cita por WhatsApp a cualquier hora, sin pasar por recepción.
 
-## Cómo se hizo
+## Proceso
 
 - Fundada junto a mi socio como agencia de automatización para clínicas.
 - El bot funciona con **n8n**: recibe los mensajes de WhatsApp (API oficial de Meta), usa la **API de Claude** para entender qué quiere el paciente y responde en lenguaje natural.
@@ -23,7 +23,7 @@ En las clínicas pequeñas, los pacientes llaman cuando ya está cerrado o cance
 - Lo que no sabe resolver, las urgencias o los mensajes ambiguos los pasa a recepción, y nunca da consejo médico.
 - Funciona en un servidor propio (Hetzner, Docker y Caddy con HTTPS), con vigilancia externa y avisos si algo falla.
 
-## Qué hace ya
+## Resultado
 
 - Confirma, anula, cambia y reserva citas por WhatsApp.
 - Manda a la clínica un resumen diario por correo y avisa al momento cuando queda un hueco libre.

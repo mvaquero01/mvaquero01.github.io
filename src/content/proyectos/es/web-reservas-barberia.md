@@ -10,11 +10,11 @@ enlaces:
 orden: 2
 ---
 
-## El problema
+## Objetivo
 
 Un amigo abrió su barbería y gestionaba las citas por teléfono y WhatsApp. Necesitaba que los clientes pudieran reservar solos y tener su agenda ordenada sin pagar una aplicación de suscripción.
 
-## Cómo se hizo
+## Proceso
 
 - Web en **React** con **Vite**, publicada en **Vercel**, pensada sobre todo para el móvil.
 - Reserva en tres pasos: servicio, día y hora, y confirmación. Solo ofrece las horas que de verdad están libres según el horario y los bloqueos.

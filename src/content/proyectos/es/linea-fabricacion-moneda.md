@@ -2,16 +2,18 @@
 titulo: "Línea de fabricación de una moneda"
 resumen: "Diseño y modelado en SolidWorks de una línea industrial para fabricar una moneda, con el flujo de trabajo y la interacción entre máquinas."
 fecha: "2024"
+duracion: "1 cuatrimestre"
+rol: "Proyecto en grupo"
 portada: /img/proyectos/linea-fabricacion-moneda/portada.jpg
 tecnologias: [SolidWorks, Procesos de fabricación]
 orden: 4
 ---
 
-## El problema
+## Objetivo
 
 Representar un proceso industrial completo: cómo pasa una moneda de la materia prima a la pieza acabada.
 
-## Cómo se hizo
+## Proceso
 
 - Definición del flujo de trabajo de la línea.
 - Modelado de cada componente en SolidWorks.

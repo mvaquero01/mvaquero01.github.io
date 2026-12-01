@@ -11,11 +11,11 @@ destacado: true
 orden: 1
 ---
 
-## The problem
+## Goal
 
-In small clinics, patients call after closing time or cancel at the last minute, and that empty slot is lost money. Reception spends a lot of time confirming and moving appointments by hand.
+In small clinics, patients call after closing time or cancel at the last minute, and that empty slot is lost money. Reception spends a lot of time confirming and moving appointments by hand. The goal is for patients to manage their appointments over WhatsApp at any time, without going through reception.
 
-## How it was done
+## Process
 
 - Founded together with my partner as an automation agency for clinics.
 - The bot runs on **n8n**: it receives WhatsApp messages (Meta's official API), uses the **Claude API** to understand what the patient wants and replies in natural language.
@@ -23,7 +23,7 @@ In small clinics, patients call after closing time or cancel at the last minute,
 - Anything it cannot handle, urgent cases or unclear messages go to reception, and it never gives medical advice.
 - It runs on a dedicated server (Hetzner, Docker and Caddy with HTTPS), with external monitoring and alerts if anything fails.
 
-## What it already does
+## Result
 
 - Confirms, cancels, reschedules and books appointments on WhatsApp.
 - Sends the clinic a daily email summary and an instant alert when a slot becomes free.
