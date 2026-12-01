@@ -13,13 +13,13 @@
     "fin": null,
     "logros": {
       "es": [
-        "Programo rutinas de medición en máquinas de medición por coordenadas (CMM) y en sistemas de medición por comparación.",
-        "Monto y calibro equipos de medición.",
-        "Preparo informes con los resultados de las mediciones y los analizo para sacar conclusiones."
+        "Montaje y calibración de equipos de medición.",
+        "Programación de rutinas de medición en máquinas de medición por coordenadas (CMM) y en sistemas de medición por comparación.",
+        "Informes con los resultados de las mediciones y análisis para sacar conclusiones."
       ],
       "en": [
-        "Write measurement programs for coordinate measuring machines (CMM) and comparative gauging systems.",
         "Set up and calibrate measuring equipment.",
+        "Write measurement programs for coordinate measuring machines (CMM) and comparative gauging systems.",
         "Prepare measurement reports and analyse the results to draw conclusions."
       ]
     },
@@ -53,8 +53,8 @@
     "fin": null,
     "logros": {
       "es": [
-        "Entreno equipos de fútbol base: planifico y dirijo las sesiones semanales.",
-        "Gestiono el grupo y me coordino con las familias y el cuerpo técnico del club."
+        "Entrenamiento de equipos de fútbol base: planificación y dirección de las sesiones semanales.",
+        "Gestión del grupo y coordinación con las familias y el cuerpo técnico del club."
       ],
       "en": [
         "Coach youth football teams, planning and leading the weekly training sessions.",
@@ -78,10 +78,10 @@
     "fin": null,
     "logros": {
       "es": [
-        "Doy clases de matemáticas, física, química y tecnología a alumnos de ESO y Bachillerato, adaptadas al nivel y al ritmo de cada uno."
+        "Clases de matemáticas, física, química y tecnología a alumnos de ESO, Bachillerato y universidad, adaptadas al nivel y al ritmo de cada uno."
       ],
       "en": [
-        "Teach maths, physics, chemistry and technology to secondary and high-school students, adapting each lesson to the student's level and pace."
+        "Teach maths, physics, chemistry and technology to secondary-school, high-school and university students, adapting each lesson to the student's level and pace."
       ]
     },
     "tecnologias": [],
