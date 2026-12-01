@@ -19,7 +19,7 @@ A friend opened his barbershop and handled bookings by phone and WhatsApp. He ne
 - **React** website with **Vite**, deployed on **Vercel**, designed mainly for mobile.
 - Three-step booking: service, date and time, and confirmation. It only offers slots that are really free, based on working hours and blocked times.
 - Data in **Firebase**, updated instantly on every device.
-- Private panel for the barber with appointments, availability and blocked times, customer records (with search and a flag for those who haven't come in for weeks), takings, statistics and settings.
+- Private panel for the barber with appointments, availability and blocked times, customer records (with search), takings, statistics and settings.
 - Email alert for every new booking, through a small Vercel API and an **n8n** workflow.
 - Promotions with start and end dates that appear and disappear on their own.
 

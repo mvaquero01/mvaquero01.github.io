@@ -19,7 +19,7 @@ Un amigo abrió su barbería y gestionaba las citas por teléfono y WhatsApp. Ne
 - Web en **React** con **Vite**, publicada en **Vercel**, pensada sobre todo para el móvil.
 - Reserva en tres pasos: servicio, día y hora, y confirmación. Solo ofrece las horas que de verdad están libres según el horario y los bloqueos.
 - Datos en **Firebase**, que se actualizan al momento en todos los dispositivos.
-- Panel privado para el barbero con citas, disponibilidad y bloqueos, ficha de clientes (con búsqueda y aviso de quien lleva semanas sin venir), caja, estadísticas y configuración.
+- Panel privado para el barbero con citas, disponibilidad y bloqueos, ficha de clientes (con búsqueda), caja, estadísticas y configuración.
 - Aviso por correo de cada cita nueva, con una pequeña API en Vercel y un flujo de **n8n**.
 - Promociones con fecha de inicio y fin que aparecen y desaparecen solas.
 

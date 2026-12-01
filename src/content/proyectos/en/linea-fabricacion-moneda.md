@@ -18,3 +18,7 @@ Represent a complete industrial process: how a coin goes from raw material to fi
 - Definition of the line's workflow.
 - SolidWorks model of each component.
 - Assembly of the line and of how the components interact.
+
+## Result
+
+A complete line modelled, from raw material to finished coin.

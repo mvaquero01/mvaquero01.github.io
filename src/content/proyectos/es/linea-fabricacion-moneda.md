@@ -18,3 +18,7 @@ Representar un proceso industrial completo: cómo pasa una moneda de la materia 
 - Definición del flujo de trabajo de la línea.
 - Modelado de cada componente en SolidWorks.
 - Montaje de la línea y de la interacción entre componentes.
+
+## Resultado
+
+Línea completa modelada, desde la materia prima hasta la moneda acabada.

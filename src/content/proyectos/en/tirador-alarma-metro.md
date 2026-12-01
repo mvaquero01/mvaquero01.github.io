@@ -19,3 +19,7 @@ Start from a physical part, the emergency handle of a metro carriage, with no dr
 - 3D model in SolidWorks.
 - Detailed drawings of the part.
 - 3D print of the replica.
+
+## Result
+
+A 3D-printed replica that reproduces the original part, with its full model and drawings.

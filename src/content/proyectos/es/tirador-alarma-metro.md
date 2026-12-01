@@ -19,3 +19,7 @@ Partir de una pieza física, el tirador de alarma de un vagón de metro, sin pla
 - Modelo 3D en SolidWorks.
 - Planos detallados de la pieza.
 - Impresión 3D de la réplica.
+
+## Resultado
+
+Réplica impresa en 3D que reproduce la pieza original, con su modelo y sus planos completos.

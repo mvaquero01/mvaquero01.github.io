@@ -18,3 +18,8 @@ Build a working radiation detector and check that it measures correctly.
 - Hardware assembly.
 - Arduino programming.
 - Calibration of the counter.
+- Radiation measurements in different places and on objects that emit radiation.
+
+## Result
+
+The counter works: it detects background radiation and picks out objects that emit radiation.

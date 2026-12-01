@@ -18,3 +18,8 @@ Construir un detector de radiación funcional y comprobar que mide bien.
 - Montaje del hardware.
 - Programación con Arduino.
 - Calibración del contador.
+- Medidas de radiación en distintos lugares y en objetos que emiten radiación.
+
+## Resultado
+
+El contador funciona: detecta la radiación de fondo y distingue los objetos que emiten radiación.
