@@ -1,5 +1,5 @@
 ---
-// La raíz de la web redirige al español, salvo que el visitante ya eligiera el inglés antes.
+// La raíz de la web siempre lleva al español. El inglés se abre con el botón de idioma o con el enlace /en/ (el del CV en inglés).
 import { ruta } from '../i18n/utils';
 const es = ruta('/es/');
 const en = ruta('/en/');
@@ -22,11 +22,8 @@ const en = ruta('/en/');
     <link rel="alternate" hreflang="es" href={new URL(es, Astro.site)} />
     <link rel="alternate" hreflang="en" href={new URL(en, Astro.site)} />
     <link rel="alternate" hreflang="x-default" href={new URL(es, Astro.site)} />
-    <script is:inline define:vars={{ es, en }}>
-      var elegido;
-      try { elegido = localStorage.getItem('idioma'); } catch (e) {}
-      var lang = elegido === 'en' ? 'en' : 'es';
-      location.replace((lang === 'es' ? es : en) + location.hash);
+    <script is:inline define:vars={{ es }}>
+      location.replace(es + location.hash);
     </script>
     <noscript><meta http-equiv="refresh" content={`0; url=${es}`} /></noscript>
   </head>
