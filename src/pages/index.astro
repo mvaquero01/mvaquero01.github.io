@@ -1,5 +1,5 @@
 ---
-// La raíz de la web solo redirige al idioma del visitante (o al que eligió antes).
+// La raíz de la web redirige al español, salvo que el visitante ya eligiera el inglés antes.
 import { ruta } from '../i18n/utils';
 const es = ruta('/es/');
 const en = ruta('/en/');
@@ -19,13 +19,13 @@ const en = ruta('/en/');
     <meta property="og:type" content="website" />
     <meta property="og:image" content={new URL('/img/og/portada-es.jpg', Astro.site)} />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="alternate" hreflang="es" href={es} />
-    <link rel="alternate" hreflang="en" href={en} />
+    <link rel="alternate" hreflang="es" href={new URL(es, Astro.site)} />
+    <link rel="alternate" hreflang="en" href={new URL(en, Astro.site)} />
+    <link rel="alternate" hreflang="x-default" href={new URL(es, Astro.site)} />
     <script is:inline define:vars={{ es, en }}>
       var elegido;
       try { elegido = localStorage.getItem('idioma'); } catch (e) {}
-      var nav = (navigator.languages || [navigator.language || 'es']).join(',').toLowerCase();
-      var lang = elegido || (/^(es|ca|gl|eu)/.test(nav) ? 'es' : 'en');
+      var lang = elegido === 'en' ? 'en' : 'es';
       location.replace((lang === 'es' ? es : en) + location.hash);
     </script>
     <noscript><meta http-equiv="refresh" content={`0; url=${es}`} /></noscript>

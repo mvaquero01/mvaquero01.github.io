@@ -40,6 +40,8 @@ const og = new URL(imagen ?? `/img/og/portada-${lang}.jpg`, Astro.site);
     <link rel="canonical" href={canonica} />
     <link rel="alternate" hreflang={lang === 'es' ? 'en' : 'es'} href={alt} />
     <link rel="alternate" hreflang={lang} href={canonica} />
+    <!-- Si el buscador no sabe qué idioma dar, el español -->
+    <link rel="alternate" hreflang="x-default" href={lang === 'es' ? canonica : alt} />
     <link rel="icon" href={`${import.meta.env.BASE_URL}favicon.svg`} type="image/svg+xml" />
     <meta property="og:title" content={tituloCompleto} />
     <meta property="og:description" content={desc} />
